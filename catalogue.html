@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Modest Dresses, Sets &amp; Corporate Wear | 2Fit Apparel</title>
+  <meta name="description" content="Browse the 2Fit Apparel catalogue by style or reference. Compare photographs and colour combinations and enquire about your chosen piece on WhatsApp." />
+  <meta name="theme-color" content="#0d0d0d" />
+  <link rel="icon" type="image/png" href="images/logo-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="2Fit Apparel" />
+  <meta property="og:title" content="Modest Dresses, Sets &amp; Corporate Wear | 2Fit Apparel" />
+  <meta property="og:description" content="Browse the 2Fit Apparel catalogue by style or reference. Compare photographs and colour combinations and enquire about your chosen piece on WhatsApp." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Modest Dresses, Sets &amp; Corporate Wear | 2Fit Apparel" />
+  <meta name="twitter:description" content="Browse the 2Fit Apparel catalogue by style or reference. Compare photographs and colour combinations and enquire about your chosen piece on WhatsApp." />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "2Fit Apparel",
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "2Fit Apparel",
+    "slogan": "Bespoke • Craftsmanship • Modesty",
+    "telephone": "+234 803 509 7720",
+    "email": "2fitapparel@gmail.com"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <script>
+  (function () {
+    const path = window.location.pathname.toLowerCase();
+
+    const isHomePage =
+      path.endsWith("/") ||
+      path.endsWith("/index.html") ||
+      path === "";
+
+    const navigationEntry = performance.getEntriesByType("navigation")[0];
+    const isRefresh = navigationEntry && navigationEntry.type === "reload";
+
+    let skipLoader = false;
+    try {
+      skipLoader = sessionStorage.getItem("skipLoader") === "true";
+      sessionStorage.removeItem("skipLoader");
+    } catch {
+      // Fall back to the normal loader when storage is unavailable.
+    }
+
+    if (!isHomePage && !isRefresh && skipLoader) {
+      document.documentElement.classList.add("skip-loader");
+    }
+  })();
+</script>
+  <!-- Luxury Loading Screen -->
+<div class="site-loader" id="siteLoader">
+  <div class="loader-inner">
+    <img width="811" height="308" src="images/logo-full.png" alt="" class="loader-logo" />
+  </div>
+</div>
+
+<!-- Page Transition Overlay -->
+<div class="page-transition" id="pageTransition"></div>
+  <a class="skip-content" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img width="500" height="500" src="images/logo-icon.png" alt="2Fit Apparel home" class="site-logo" />
+      </a>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="catalogue.html" class="active" aria-current="page">Catalogue</a></li>
+        <li><a href="bookings.html">Bookings</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <a href="bookings.html" class="nav-btn">Book Now</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero catalogue-page-hero">
+      <div class="page-hero-content">
+        <p class="section-label">2Fit Catalogue</p>
+
+        <h1>Explore Pieces Made With Craftsmanship</h1>
+
+        <p>
+          Browse fashion pieces from 2Fit Apparel created for bespoke styling,
+          modest dressing, confidence, and excellent presentation.
+        </p>
+      </div>
+      <img width="720" height="1080" class="page-portrait" src="images/products/zahra/colours.webp" alt="Colour combinations from The Zahra Collection" loading="eager" fetchpriority="high" />
+    </section>
+
+    <section class="catalogue-intro">
+      <div>
+        <p class="section-label">Fresh Pieces</p>
+        <h2>Shop Our Latest Collection</h2>
+      </div>
+
+      <p>
+        Prices and availability may change based on size, fabric, colour, and
+        custom requests. Contact us to confirm your preferred fit before payment.
+      </p>
+    </section>
+
+    <div class="catalogue-tools">
+      <label for="catalogueSearch">Find your next fit</label>
+      <div class="catalogue-search-row">
+        <input id="catalogueSearch" type="search" placeholder="Search by name or reference, e.g. Amara or 2F001" aria-controls="catalogueGrid" />
+        <button type="button" class="btn outline-btn" id="clearCatalogue">Reset</button>
+      </div>
+    </div>
+    <section class="catalogue-filter" aria-label="Filter products by category">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" aria-controls="catalogueGrid">All</button>
+      <button type="button" class="filter-btn" data-filter="modest-dresses" aria-pressed="false" aria-controls="catalogueGrid">Modest Dresses</button>
+      <button type="button" class="filter-btn" data-filter="two-piece-sets" aria-pressed="false" aria-controls="catalogueGrid">Two-Piece Sets</button>
+      <button type="button" class="filter-btn" data-filter="dress-jacket-sets" aria-pressed="false" aria-controls="catalogueGrid">Dress &amp; Jacket Sets</button>
+      <button type="button" class="filter-btn" data-filter="corporate-wear" aria-pressed="false" aria-controls="catalogueGrid">Corporate Wear</button>
+    </section>
+    <section class="catalogue-section" aria-label="Product collection">
+      <p id="catalogueCount" class="catalogue-count" role="status" aria-live="polite" aria-atomic="true">9 pieces</p>
+      <div class="catalogue-grid" id="catalogueGrid">
+
+        <article class="catalogue-card" data-category="modest-dresses" data-product="2F001" aria-labelledby="title-2F001">
+          <button type="button" class="catalogue-image product-open" data-product="2F001" aria-label="View The Amara Dress details" aria-haspopup="dialog" aria-controls="productDialog">
+            <img width="864" height="1080" src="images/products/amara/navy-burgundy.webp" alt="The Amara Dress in navy with contrasting burgundy sleeves" loading="lazy" decoding="async" />
+          </button>
+          <div class="catalogue-info">
+            <p class="product-category">Modest Dresses</p>
+            <p class="product-reference">2F001</p>
+            <h3 id="title-2F001">The Amara Dress</h3>
+            <p>A flowing full-length dress featuring contrasting sleeves, refined neckline detailing and an elegant silhouette.</p>
+            <div class="catalogue-meta"><strong>Enquire for Price</strong></div>
+            <div class="catalogue-actions">
+              <button type="button" class="catalogue-link product-open" data-product="2F001" aria-label="View details for The Amara Dress" aria-haspopup="dialog" aria-controls="productDialog">View Details <span aria-hidden="true">↗</span></button>
+              <a class="product-enquiry" href="https://wa.me/2348035097720?text=Hello%202Fit%20Apparel%2C%0AI%20would%20like%20to%20enquire%20about%20The%20Amara%20Dress%20(Reference%3A%202F001).%0APlease%20confirm%20the%20price%2C%20colour%20options%20and%20availability." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about The Amara Dress, reference 2F001">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalogue-card" data-category="two-piece-sets" data-product="2F002" aria-labelledby="title-2F002">
+          <button type="button" class="catalogue-image product-open" data-product="2F002" aria-label="View The Azure Ensemble details" aria-haspopup="dialog" aria-controls="productDialog">
+            <img width="720" height="1080" src="images/products/azure/blue-model.webp" alt="The Azure Ensemble with gathered blue sleeves and a flowing maxi skirt" loading="lazy" decoding="async" />
+          </button>
+          <div class="catalogue-info">
+            <p class="product-category">Two-Piece Sets</p>
+            <p class="product-reference">2F002</p>
+            <h3 id="title-2F002">The Azure Ensemble</h3>
+            <p>A coordinated blue ensemble featuring a tailored button-front jacket, gathered sleeves and a flowing maxi skirt.</p>
+            <div class="catalogue-meta"><strong>Enquire for Price</strong></div>
+            <div class="catalogue-actions">
+              <button type="button" class="catalogue-link product-open" data-product="2F002" aria-label="View details for The Azure Ensemble" aria-haspopup="dialog" aria-controls="productDialog">View Details <span aria-hidden="true">↗</span></button>
+              <a class="product-enquiry" href="https://wa.me/2348035097720?text=Hello%202Fit%20Apparel%2C%0AI%20would%20like%20to%20enquire%20about%20The%20Azure%20Ensemble%20(Reference%3A%202F002).%0APlease%20confirm%20the%20price%2C%20colour%20options%20and%20availability." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about The Azure Ensemble, reference 2F002">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalogue-card" data-category="dress-jacket-sets" data-product="2F003" aria-labelledby="title-2F003">
+          <button type="button" class="catalogue-image product-open" data-product="2F003" aria-label="View The Zahra Collection details" aria-haspopup="dialog" aria-controls="productDialog">
+            <img width="720" height="1080" src="images/products/zahra/pink-navy.webp" alt="The Zahra Collection pink dress with an embellished navy jacket" loading="lazy" decoding="async" />
+          </button>
+          <div class="catalogue-info">
+            <p class="product-category">Dress &amp; Jacket Sets</p>
+            <p class="product-reference">2F003</p>
+            <h3 id="title-2F003">The Zahra Collection</h3>
+            <p>An elegant full-length dress paired with a contrasting embellished jacket.</p>
+            <div class="catalogue-meta"><strong>Enquire for Price</strong></div>
+            <div class="catalogue-actions">
+              <button type="button" class="catalogue-link product-open" data-product="2F003" aria-label="View details for The Zahra Collection" aria-haspopup="dialog" aria-controls="productDialog">View Details <span aria-hidden="true">↗</span></button>
+              <a class="product-enquiry" href="https://wa.me/2348035097720?text=Hello%202Fit%20Apparel%2C%0AI%20would%20like%20to%20enquire%20about%20The%20Zahra%20Collection%20(Reference%3A%202F003).%0APlease%20confirm%20the%20price%2C%20colour%20options%20and%20availability." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about The Zahra Collection, reference 2F003">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalogue-card" data-category="modest-dresses" data-product="2F004" aria-labelledby="title-2F004">
+          <button type="button" class="catalogue-image product-open" data-product="2F004" aria-label="View The Noor Dress details" aria-haspopup="dialog" aria-controls="productDialog">
+            <img width="652" height="1080" src="images/products/noor/navy-blue.webp" alt="The Noor Dress in navy with asymmetrical sky-blue trim" loading="lazy" decoding="async" />
+          </button>
+          <div class="catalogue-info">
+            <p class="product-category">Modest Dresses</p>
+            <p class="product-reference">2F004</p>
+            <h3 id="title-2F004">The Noor Dress</h3>
+            <p>A sophisticated maxi dress featuring asymmetrical contrast detailing and coordinated sleeve accents.</p>
+            <div class="catalogue-meta"><strong>Enquire for Price</strong></div>
+            <div class="catalogue-actions">
+              <button type="button" class="catalogue-link product-open" data-product="2F004" aria-label="View details for The Noor Dress" aria-haspopup="dialog" aria-controls="productDialog">View Details <span aria-hidden="true">↗</span></button>
+              <a class="product-enquiry" href="https://wa.me/2348035097720?text=Hello%202Fit%20Apparel%2C%0AI%20would%20like%20to%20enquire%20about%20The%20Noor%20Dress%20(Reference%3A%202F004).%0APlease%20confirm%20the%20price%2C%20colour%20options%20and%20availability." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about The Noor Dress, reference 2F004">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalogue-card" data-category="two-piece-sets" data-product="2F005" aria-labelledby="title-2F005">
+          <button type="button" class="catalogue-image product-open" data-product="2F005" aria-label="View The Violet Bloom details" aria-haspopup="dialog" aria-controls="productDialog">
+            <img width="720" height="1080" src="images/products/violet-bloom/purple-floral.webp" alt="The Violet Bloom — Purple floral — model" loading="lazy" decoding="async" />
+          </button>
+          <div class="catalogue-info">
+            <p class="product-category">Two-Piece Sets</p>
+            <p class="product-reference">2F005</p>
+            <h3 id="title-2F005">The Violet Bloom</h3>
+            <p>A floral tailored top paired with a flowing purple skirt.</p>
+            <div class="catalogue-meta"><strong>Enquire for Price</strong></div>
+            <div class="catalogue-actions">
+              <button type="button" class="catalogue-link product-open" data-product="2F005" aria-label="View details for The Violet Bloom" aria-haspopup="dialog" aria-controls="productDialog">View Details <span aria-hidden="true">↗</span></button>
+              <a class="product-enquiry" href="https://wa.me/2348035097720?text=Hello%202Fit%20Apparel%2C%0AI%20would%20like%20to%20enquire%20about%20The%20Violet%20Bloom%20(Reference%3A%202F005).%0APlease%20confirm%20the%20price%2C%20colour%20options%20and%20availability." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about The Violet Bloom, reference 2F005">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalogue-card" data-category="two-piece-sets" data-product="2F006" aria-labelledby="title-2F006">
+          <button type="button" class="catalogue-image product-open" data-product="2F006" aria-label="View The Lilac Grace details" aria-haspopup="dialog" aria-controls="productDialog">
+            <img width="720" height="1080" src="images/products/lilac-grace/pink-model.webp" alt="The Lilac Grace — Pink-lilac stripes — model" loading="lazy" decoding="async" />
+          </button>
+          <div class="catalogue-info">
+            <p class="product-category">Two-Piece Sets</p>
+            <p class="product-reference">2F006</p>
+            <h3 id="title-2F006">The Lilac Grace</h3>
+            <p>A striped lilac ensemble featuring a relaxed longline top, statement cuffs and a coordinated flowing skirt.</p>
+            <div class="catalogue-meta"><strong>Enquire for Price</strong></div>
+            <div class="catalogue-actions">
+              <button type="button" class="catalogue-link product-open" data-product="2F006" aria-label="View details for The Lilac Grace" aria-haspopup="dialog" aria-controls="productDialog">View Details <span aria-hidden="true">↗</span></button>
+              <a class="product-enquiry" href="https://wa.me/2348035097720?text=Hello%202Fit%20Apparel%2C%0AI%20would%20like%20to%20enquire%20about%20The%20Lilac%20Grace%20(Reference%3A%202F006).%0APlease%20confirm%20the%20price%2C%20colour%20options%20and%20availability." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about The Lilac Grace, reference 2F006">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalogue-card" data-category="modest-dresses" data-product="2F007" aria-labelledby="title-2F007">
+          <button type="button" class="catalogue-image product-open" data-product="2F007" aria-label="View The Safiya Dress details" aria-haspopup="dialog" aria-controls="productDialog">
+            <img width="864" height="1080" src="images/products/safiya/dusty-pink.webp" alt="The Safiya Dress with a dusty pink skirt and patterned sleeves" loading="lazy" decoding="async" />
+          </button>
+          <div class="catalogue-info">
+            <p class="product-category">Modest Dresses</p>
+            <p class="product-reference">2F007</p>
+            <h3 id="title-2F007">The Safiya Dress</h3>
+            <p>A full-length dress featuring patterned sleeves, a contrasting upper panel and refined vertical detailing.</p>
+            <div class="catalogue-meta"><strong>Enquire for Price</strong></div>
+            <div class="catalogue-actions">
+              <button type="button" class="catalogue-link product-open" data-product="2F007" aria-label="View details for The Safiya Dress" aria-haspopup="dialog" aria-controls="productDialog">View Details <span aria-hidden="true">↗</span></button>
+              <a class="product-enquiry" href="https://wa.me/2348035097720?text=Hello%202Fit%20Apparel%2C%0AI%20would%20like%20to%20enquire%20about%20The%20Safiya%20Dress%20(Reference%3A%202F007).%0APlease%20confirm%20the%20price%2C%20colour%20options%20and%20availability." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about The Safiya Dress, reference 2F007">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalogue-card" data-category="corporate-wear" data-product="2F008" aria-labelledby="title-2F008">
+          <button type="button" class="catalogue-image product-open" data-product="2F008" aria-label="View The Roselle Ensemble details" aria-haspopup="dialog" aria-controls="productDialog">
+            <img width="720" height="1080" src="images/products/roselle/burgundy-floral.webp" alt="The Roselle Ensemble — Burgundy floral — model" loading="lazy" decoding="async" />
+          </button>
+          <div class="catalogue-info">
+            <p class="product-category">Corporate Wear</p>
+            <p class="product-reference">2F008</p>
+            <h3 id="title-2F008">The Roselle Ensemble</h3>
+            <p>A burgundy ensemble featuring floral detailing, a belted peplum top and a coordinated straight skirt.</p>
+            <div class="catalogue-meta"><strong>Enquire for Price</strong></div>
+            <div class="catalogue-actions">
+              <button type="button" class="catalogue-link product-open" data-product="2F008" aria-label="View details for The Roselle Ensemble" aria-haspopup="dialog" aria-controls="productDialog">View Details <span aria-hidden="true">↗</span></button>
+              <a class="product-enquiry" href="https://wa.me/2348035097720?text=Hello%202Fit%20Apparel%2C%0AI%20would%20like%20to%20enquire%20about%20The%20Roselle%20Ensemble%20(Reference%3A%202F008).%0APlease%20confirm%20the%20price%2C%20colour%20options%20and%20availability." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about The Roselle Ensemble, reference 2F008">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalogue-card" data-category="corporate-wear" data-product="2F009" aria-labelledby="title-2F009">
+          <button type="button" class="catalogue-image product-open" data-product="2F009" aria-label="View The Classic Executive details" aria-haspopup="dialog" aria-controls="productDialog">
+            <img width="720" height="1080" src="images/products/classic-executive/taupe-executive.webp" alt="The Classic Executive with a structured taupe jacket and matching skirt" loading="lazy" decoding="async" />
+          </button>
+          <div class="catalogue-info">
+            <p class="product-category">Corporate Wear</p>
+            <p class="product-reference">2F009</p>
+            <h3 id="title-2F009">The Classic Executive</h3>
+            <p>A refined executive ensemble featuring a structured button-front jacket and coordinated skirt.</p>
+            <div class="catalogue-meta"><strong>Enquire for Price</strong></div>
+            <div class="catalogue-actions">
+              <button type="button" class="catalogue-link product-open" data-product="2F009" aria-label="View details for The Classic Executive" aria-haspopup="dialog" aria-controls="productDialog">View Details <span aria-hidden="true">↗</span></button>
+              <a class="product-enquiry" href="https://wa.me/2348035097720?text=Hello%202Fit%20Apparel%2C%0AI%20would%20like%20to%20enquire%20about%20The%20Classic%20Executive%20(Reference%3A%202F009).%0APlease%20confirm%20the%20price%2C%20colour%20options%20and%20availability." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about The Classic Executive, reference 2F009">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div id="catalogueEmpty" class="catalogue-empty" hidden>
+        <h2>No matching pieces</h2>
+        <p>Try a different name or reference, or reset the filters to explore the collection.</p>
+      </div>
+    </section>
+
+    <section class="notice-section">
+      <div>
+        <p class="section-label">Before You Order</p>
+        <h2>Need a different size, colour, or custom style?</h2>
+      </div>
+
+      <p>
+        You can request a custom size, colour, or style through our booking page.
+        Send your preferred details and we will confirm availability, price, and timeline.
+      </p>
+
+      <a href="bookings.html" class="btn primary-btn">Make a Custom Request</a>
+    </section>
+
+    <section class="cta-section">
+      <div>
+        <p class="section-label">Found Something You Like?</p>
+        <h2>Send your order request and confirm your fit.</h2>
+      </div>
+
+      <a href="bookings.html" class="btn light-btn">Order Now</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-wrap">
+        <img width="811" height="308" src="images/logo-full.png" alt="2Fit Apparel home" class="footer-logo-img" />
+      </a>
+    </div>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="bookings.html">Bookings</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-contact">
+      <a href="tel:+2348035097720">+234 803 509 7720</a>
+      <a href="mailto:2fitapparel@gmail.com">2fitapparel@gmail.com</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 2Fit Apparel. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <dialog id="productDialog" class="product-dialog" aria-labelledby="productTitle" aria-describedby="productDescription">
+    <div class="product-dialog-toolbar">
+      <p class="section-label">A closer look</p>
+      <button type="button" class="gallery-control" id="closeProduct" aria-label="Close product details" autofocus>Close <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="product-dialog-layout">
+      <section class="product-gallery" aria-label="Product photographs">
+        <button type="button" class="gallery-main" id="openPreview" aria-label="Open full-screen image preview" aria-haspopup="dialog" aria-controls="imagePreview">
+          <img id="productImage" alt="" />
+          <span>View full screen <span aria-hidden="true">↗</span></span>
+        </button>
+        <div class="gallery-navigation">
+          <button type="button" class="gallery-control" id="previousImage" aria-label="Previous product image">←</button>
+          <p id="galleryCaption" role="status" aria-live="polite" aria-atomic="true"></p>
+          <button type="button" class="gallery-control" id="nextImage" aria-label="Next product image">→</button>
+        </div>
+        <div id="productThumbnails" class="product-thumbnails" role="group" aria-label="Choose a product photograph"></div>
+        <p class="gallery-hint">Use the arrow keys to browse photographs. Press Escape to close.</p>
+      </section>
+      <section class="product-detail-copy">
+        <p id="productCategory" class="product-category"></p>
+        <p id="productReference" class="product-reference"></p>
+        <h2 id="productTitle"></h2>
+        <p id="productDescription"></p>
+        <p class="product-price">Enquire for Price</p>
+        <div class="product-colour-note">
+          <h3>Colours shown</h3>
+          <p id="productColours"></p>
+          <p>Colour names describe the photographs. Please confirm your preferred colour and availability with us.</p>
+          <p id="collageNote" hidden>Additional colour combinations are shown together in the reference collage.</p>
+        </div>
+        <a id="productWhatsApp" class="btn primary-btn" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        <p class="gallery-hint">Your enquiry includes the product name and reference. Opens WhatsApp in a new tab.</p>
+      </section>
+    </div>
+  </dialog>
+
+  <dialog id="imagePreview" class="image-preview" aria-labelledby="previewTitle">
+    <div class="preview-toolbar">
+      <h2 id="previewTitle">Product image preview</h2>
+      <button type="button" class="gallery-control" id="closePreview" aria-label="Close full-screen preview" autofocus>Close <span aria-hidden="true">×</span></button>
+    </div>
+    <img id="previewImage" alt="" />
+    <div class="gallery-navigation">
+      <button type="button" class="gallery-control" id="previewPrevious" aria-label="Previous preview image">←</button>
+      <p id="previewCaption" role="status" aria-live="polite" aria-atomic="true"></p>
+      <button type="button" class="gallery-control" id="previewNext" aria-label="Next preview image">→</button>
+    </div>
+  </dialog>
+  <script id="catalogueData" type="application/json">
+[
+  {
+    "code": "2F001",
+    "name": "The Amara Dress",
+    "category": "Modest Dresses",
+    "key": "modest-dresses",
+    "description": "A flowing full-length dress featuring contrasting sleeves, refined neckline detailing and an elegant silhouette.",
+    "colours": "Photographed in navy with burgundy and red with black. The colour collage also shows pink with black, black with tan, olive with cream, cream with navy, rust with cream and charcoal with burgundy.",
+    "images": [
+      [
+        "amara/navy-burgundy.webp",
+        "Navy & burgundy — model"
+      ],
+      [
+        "amara/red-black.webp",
+        "Red & black — mannequin"
+      ],
+      [
+        "amara/colours.webp",
+        "Colour reference collage"
+      ]
+    ]
+  },
+  {
+    "code": "2F002",
+    "name": "The Azure Ensemble",
+    "category": "Two-Piece Sets",
+    "key": "two-piece-sets",
+    "description": "A coordinated blue ensemble featuring a tailored button-front jacket, gathered sleeves and a flowing maxi skirt.",
+    "colours": "Blue, shown on a model and a mannequin.",
+    "images": [
+      [
+        "azure/blue-model.webp",
+        "Blue — model"
+      ],
+      [
+        "azure/blue-mannequin.webp",
+        "Blue — mannequin"
+      ]
+    ]
+  },
+  {
+    "code": "2F003",
+    "name": "The Zahra Collection",
+    "category": "Dress & Jacket Sets",
+    "key": "dress-jacket-sets",
+    "description": "An elegant full-length dress paired with a contrasting embellished jacket.",
+    "colours": "Pink dress with navy jacket. The colour collage also shows navy with red, light blue with navy and green with cream.",
+    "images": [
+      [
+        "zahra/pink-navy.webp",
+        "Pink & navy — dress and jacket"
+      ],
+      [
+        "zahra/colours.webp",
+        "Colour reference collage"
+      ]
+    ]
+  },
+  {
+    "code": "2F004",
+    "name": "The Noor Dress",
+    "category": "Modest Dresses",
+    "key": "modest-dresses",
+    "description": "A sophisticated maxi dress featuring asymmetrical contrast detailing and coordinated sleeve accents.",
+    "colours": "Navy with sky blue. The colour collage also shows black & ivory, wine & peach and coffee brown & beige.",
+    "images": [
+      [
+        "noor/navy-blue.webp",
+        "Navy & sky blue — model"
+      ],
+      [
+        "noor/colours.webp",
+        "Colour reference collage"
+      ]
+    ]
+  },
+  {
+    "code": "2F005",
+    "name": "The Violet Bloom",
+    "category": "Two-Piece Sets",
+    "key": "two-piece-sets",
+    "description": "A floral tailored top paired with a flowing purple skirt.",
+    "colours": "Purple skirt with a white and purple floral top, as photographed.",
+    "images": [
+      [
+        "violet-bloom/purple-floral.webp",
+        "Purple floral — model"
+      ]
+    ]
+  },
+  {
+    "code": "2F006",
+    "name": "The Lilac Grace",
+    "category": "Two-Piece Sets",
+    "key": "two-piece-sets",
+    "description": "A striped lilac ensemble featuring a relaxed longline top, statement cuffs and a coordinated flowing skirt.",
+    "colours": "Pink-lilac with dark stripes, shown on a model and in a garment display.",
+    "images": [
+      [
+        "lilac-grace/pink-model.webp",
+        "Pink-lilac stripes — model"
+      ],
+      [
+        "lilac-grace/pink-display.webp",
+        "Pink-lilac stripes — garment display"
+      ]
+    ]
+  },
+  {
+    "code": "2F007",
+    "name": "The Safiya Dress",
+    "category": "Modest Dresses",
+    "key": "modest-dresses",
+    "description": "A full-length dress featuring patterned sleeves, a contrasting upper panel and refined vertical detailing.",
+    "colours": "Dusty pink with dark patterned detailing. The colour collage also shows beige, plum, olive, muted blue and black versions.",
+    "images": [
+      [
+        "safiya/dusty-pink.webp",
+        "Dusty pink — model"
+      ],
+      [
+        "safiya/colours.webp",
+        "Colour reference collage"
+      ]
+    ]
+  },
+  {
+    "code": "2F008",
+    "name": "The Roselle Ensemble",
+    "category": "Corporate Wear",
+    "key": "corporate-wear",
+    "description": "A burgundy ensemble featuring floral detailing, a belted peplum top and a coordinated straight skirt.",
+    "colours": "Burgundy with dark floral panels and pink and white flowers, as photographed.",
+    "images": [
+      [
+        "roselle/burgundy-floral.webp",
+        "Burgundy floral — model"
+      ]
+    ]
+  },
+  {
+    "code": "2F009",
+    "name": "The Classic Executive",
+    "category": "Corporate Wear",
+    "key": "corporate-wear",
+    "description": "A refined executive ensemble featuring a structured button-front jacket and coordinated skirt.",
+    "colours": "Taupe, as photographed.",
+    "images": [
+      [
+        "classic-executive/taupe-executive.webp",
+        "Taupe — model"
+      ]
+    ]
+  }
+]
+  </script>
+
+  <script src="main.js"></script>
+</body>
+</html>

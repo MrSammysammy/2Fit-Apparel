@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Book a Fitting or Request a Custom Outfit | 2Fit Apparel</title>
+  <meta name="description" content="Request a fitting, style consultation, catalogue piece or bespoke outfit. Share your preferences with 2Fit Apparel through WhatsApp." />
+  <meta name="theme-color" content="#0d0d0d" />
+  <link rel="icon" type="image/png" href="images/logo-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="2Fit Apparel" />
+  <meta property="og:title" content="Book a Fitting or Request a Custom Outfit | 2Fit Apparel" />
+  <meta property="og:description" content="Request a fitting, style consultation, catalogue piece or bespoke outfit. Share your preferences with 2Fit Apparel through WhatsApp." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Book a Fitting or Request a Custom Outfit | 2Fit Apparel" />
+  <meta name="twitter:description" content="Request a fitting, style consultation, catalogue piece or bespoke outfit. Share your preferences with 2Fit Apparel through WhatsApp." />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "2Fit Apparel",
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "2Fit Apparel",
+    "slogan": "Bespoke • Craftsmanship • Modesty",
+    "telephone": "+234 803 509 7720",
+    "email": "2fitapparel@gmail.com"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <script>
+  (function () {
+    const path = window.location.pathname.toLowerCase();
+
+    const isHomePage =
+      path.endsWith("/") ||
+      path.endsWith("/index.html") ||
+      path === "";
+
+    const navigationEntry = performance.getEntriesByType("navigation")[0];
+    const isRefresh = navigationEntry && navigationEntry.type === "reload";
+
+    let skipLoader = false;
+    try {
+      skipLoader = sessionStorage.getItem("skipLoader") === "true";
+      sessionStorage.removeItem("skipLoader");
+    } catch {
+      // Fall back to the normal loader when storage is unavailable.
+    }
+
+    if (!isHomePage && !isRefresh && skipLoader) {
+      document.documentElement.classList.add("skip-loader");
+    }
+  })();
+</script>
+  <!-- Luxury Loading Screen -->
+<div class="site-loader" id="siteLoader">
+  <div class="loader-inner">
+    <img width="811" height="308" src="images/logo-full.png" alt="" class="loader-logo" />
+  </div>
+</div>
+
+<!-- Page Transition Overlay -->
+<div class="page-transition" id="pageTransition"></div>
+  <a class="skip-content" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img width="500" height="500" src="images/logo-icon.png" alt="2Fit Apparel home" class="site-logo" />
+      </a>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="bookings.html" class="active" aria-current="page">Bookings</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <a href="catalogue.html" class="nav-btn">Shop Now</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero bookings-page-hero">
+      <div class="page-hero-content">
+        <p class="section-label">Bookings</p>
+
+        <h1>Book a Fitting or Request Your Next Elegant Fit</h1>
+
+        <p>
+          Use this page to book a fitting session, request a custom outfit,
+          make an order enquiry, or speak with us about your preferred style.
+        </p>
+      </div>
+      <img width="720" height="1080" class="page-portrait" src="images/products/violet-bloom/purple-floral.webp" alt="The Violet Bloom floral top and purple skirt" loading="eager" fetchpriority="high" />
+    </section>
+
+    <section class="booking-intro">
+      <div>
+        <p class="section-label">Start Here</p>
+        <h2>Tell Us What You Need</h2>
+      </div>
+
+      <p>
+        Fill in your details clearly so we can understand your request and get
+        back to you with availability, pricing, timeline, and the next steps.
+      </p>
+    </section>
+
+    <section class="booking-section">
+      <div class="booking-form-wrap">
+        <form class="booking-form" action="#" method="post">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="phoneNumber">Phone Number</label>
+              <input
+                type="tel"
+                id="phoneNumber"
+                name="phoneNumber"
+                placeholder="Enter your phone number"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="emailAddress">Email Address</label>
+              <input
+                type="email"
+                id="emailAddress"
+                name="emailAddress"
+                placeholder="Enter your email address"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="serviceType">Booking Type</label>
+              <select id="serviceType" name="serviceType" required>
+                <option value="">Select a booking type</option>
+                <option value="catalogue-order">Catalogue Order</option>
+                <option value="fitting">Fitting Session</option>
+                <option value="custom">Custom Clothing Request</option>
+                <option value="styling">Style Consultation</option>
+                <option value="bulk">Bulk / Group Order</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="preferredDate">Preferred Date</label>
+              <input type="date" id="preferredDate" name="preferredDate" />
+            </div>
+
+            <div class="form-group">
+              <label for="preferredTime">Preferred Time</label>
+              <input type="time" id="preferredTime" name="preferredTime" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="size">Preferred Size</label>
+              <select id="size" name="size">
+                <option value="">Select size</option>
+                <option value="xs">XS</option>
+                <option value="s">S</option>
+                <option value="m">M</option>
+                <option value="l">L</option>
+                <option value="xl">XL</option>
+                <option value="xxl">XXL</option>
+                <option value="custom">Custom Size</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="budget">Estimated Budget</label>
+              <input
+                type="text"
+                id="budget"
+                name="budget"
+                placeholder="Example: ₦50,000 - ₦100,000"
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="requestDetails">Request Details</label>
+            <textarea
+              id="requestDetails"
+              name="requestDetails"
+              rows="6"
+              placeholder="Describe the outfit, product name, size, colour, quantity, delivery location, or style inspiration you have in mind."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn primary-btn form-btn">
+            Submit Booking Request
+          </button>
+        </form>
+      </div>
+
+      <aside class="booking-side-card">
+        <p class="section-label">Booking Guide</p>
+        <h3>Before You Submit</h3>
+
+        <ul>
+          <li>Confirm the product name if ordering from the catalogue.</li>
+          <li>Include your preferred size, colour, and quantity.</li>
+          <li>For custom outfits, describe the style clearly.</li>
+          <li>Add your delivery location if you want delivery.</li>
+          <li>We will contact you to confirm price and availability.</li>
+        </ul>
+
+        <div class="booking-contact-box">
+          <h4>Prefer WhatsApp?</h4>
+          <p>You can also message us directly for faster order confirmation.</p>
+          <a href="https://wa.me/2348035097720" target="_blank" rel="noopener">
+            Chat on WhatsApp
+          </a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="booking-options-section">
+      <div class="section-heading">
+        <p class="section-label">What You Can Book</p>
+
+        <h2>Choose the Right Request</h2>
+
+        <p>
+          2Fit Apparel gives you different ways to shop, style, and request your
+          preferred outfit.
+        </p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="service-number">01</span>
+          <h3>Catalogue Order</h3>
+          <p>
+            Select a piece from our catalogue and send your size, colour, and
+            delivery details for confirmation.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">02</span>
+          <h3>Fitting Session</h3>
+          <p>
+            Book a session for measurement, adjustment, or fitting support
+            before your final outfit is completed.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">03</span>
+          <h3>Custom Request</h3>
+          <p>
+            Send your outfit inspiration and preferred details so we can guide
+            you on pricing, fabric, and timeline.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div>
+        <p class="section-label">Need Help Choosing?</p>
+        <h2>Talk to us before placing your request.</h2>
+      </div>
+
+      <a href="contact.html" class="btn light-btn">Contact Us</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-wrap">
+        <img width="811" height="308" src="images/logo-full.png" alt="2Fit Apparel home" class="footer-logo-img" />
+      </a>
+    </div>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="bookings.html">Bookings</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-contact">
+      <a href="tel:+2348035097720">+234 803 509 7720</a>
+      <a href="mailto:2fitapparel@gmail.com">2fitapparel@gmail.com</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 2Fit Apparel. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
