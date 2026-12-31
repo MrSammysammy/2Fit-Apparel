@@ -85,58 +85,56 @@ window.addEventListener("pageshow", (event) => {
 
 const pageTransition = document.getElementById("pageTransition");
 
-const internalLinks = document.querySelectorAll("a[href]");
+document.addEventListener("click", (event) => {
+  const link = event.target.closest("a[href]");
+  if (!link) return;
+  const href = link.getAttribute("href");
 
-internalLinks.forEach((link) => {
-  link.addEventListener("click", (event) => {
-    const href = link.getAttribute("href");
+  if (!href || event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
+    return;
+  }
 
-    if (!href || event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
-      return;
-    }
+  const targetURL = new URL(href, window.location.href);
 
-    const targetURL = new URL(href, window.location.href);
+  const isSamePage = targetURL.href === window.location.href;
+  const isExternal = targetURL.hostname !== window.location.hostname;
+  const isNewTab = link.getAttribute("target") === "_blank";
+  const isDownload = link.hasAttribute("download");
+  const isHashLink = href.startsWith("#");
+  const isEmail = href.startsWith("mailto:");
+  const isPhone = href.startsWith("tel:");
+  const isWhatsApp = href.includes("wa.me");
+  const isJavascript = href.startsWith("javascript:");
 
-    const isSamePage = targetURL.href === window.location.href;
-    const isExternal = targetURL.hostname !== window.location.hostname;
-    const isNewTab = link.getAttribute("target") === "_blank";
-    const isDownload = link.hasAttribute("download");
-    const isHashLink = href.startsWith("#");
-    const isEmail = href.startsWith("mailto:");
-    const isPhone = href.startsWith("tel:");
-    const isWhatsApp = href.includes("wa.me");
-    const isJavascript = href.startsWith("javascript:");
+  if (
+    isSamePage ||
+    isExternal ||
+    isNewTab ||
+    isDownload ||
+    isHashLink ||
+    isEmail ||
+    isPhone ||
+    isWhatsApp ||
+    isJavascript
+  ) {
+    return;
+  }
 
-    if (
-      isSamePage ||
-      isExternal ||
-      isNewTab ||
-      isDownload ||
-      isHashLink ||
-      isEmail ||
-      isPhone ||
-      isWhatsApp ||
-      isJavascript
-    ) {
-      return;
-    }
+  event.preventDefault();
 
-    event.preventDefault();
+  try {
+    sessionStorage.setItem("skipLoader", "true");
+  } catch {
+    // Navigation still works with storage disabled.
+  }
 
-    try {
-      sessionStorage.setItem("skipLoader", "true");
-    } catch {
-      // Navigation still works with storage disabled.
-    }
+  if (pageTransition) {
+    pageTransition.classList.add("active");
+  }
 
-    if (pageTransition) {
-      pageTransition.classList.add("active");
-    }
-
-    setTimeout(() => {
-      window.location.href = href;
-    }, 650);
-  });
+  setTimeout(() => {
+    window.location.href = href;
+  }, 650);
 });
 
 /* =========================
@@ -202,15 +200,13 @@ const revealElements = [
   ".cta-section"
 ];
 
-revealElements.forEach((selector) => {
-  const elements = document.querySelectorAll(selector);
-
-  elements.forEach((element, index) => {
-    element.classList.add("reveal");
-
-    const delayClass = `reveal-delay-${(index % 4) + 1}`;
-    element.classList.add(delayClass);
-  });
+const revealTargets = document.querySelectorAll(revealElements.join(","));
+const revealCounts = new Map();
+revealTargets.forEach((element) => {
+  const group = revealElements.find((selector) => element.matches(selector));
+  const index = revealCounts.get(group) || 0;
+  element.classList.add("reveal", "reveal-delay-" + (index % 4 + 1));
+  revealCounts.set(group, index + 1);
 });
 
 const observerOptions = {
@@ -228,11 +224,11 @@ if ("IntersectionObserver" in window) {
     });
   }, observerOptions);
 
-  document.querySelectorAll(".reveal").forEach((element) => {
+  revealTargets.forEach((element) => {
     revealObserver.observe(element);
   });
 } else {
-  document.querySelectorAll(".reveal").forEach((element) => {
+  revealTargets.forEach((element) => {
     element.classList.add("show");
   });
 }

@@ -43,6 +43,7 @@
 }
   </script>
   <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
 </head>
 
 <body>
@@ -74,7 +75,7 @@
   <!-- Luxury Loading Screen -->
 <div class="site-loader" id="siteLoader">
   <div class="loader-inner">
-    <img width="811" height="308" src="images/logo-full.png" alt="" class="loader-logo" />
+    <img width="811" height="308" sizes="(max-width: 520px) min(92vw, 340px), min(90vw, 640px)" srcset="images/responsive/logo-full-320.webp 320w, images/responsive/logo-full-480.webp 480w, images/responsive/logo-full-680.webp 680w, images/logo-full.png 811w" src="images/logo-full.png" alt="" class="loader-logo" />
   </div>
 </div>
 
@@ -84,7 +85,7 @@
   <header class="site-header">
     <nav class="navbar">
       <a href="index.html" class="logo">
-        <img width="500" height="500" src="images/logo-icon.png" alt="2Fit Apparel home" class="site-logo" />
+        <img width="500" height="500" sizes="(max-width: 520px) 106px, 124px" srcset="images/responsive/logo-icon-128.webp 128w, images/responsive/logo-icon-256.webp 256w, images/logo-icon.png 500w" src="images/logo-icon.png" alt="2Fit Apparel home" class="site-logo" />
       </a>
 
       <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
@@ -116,12 +117,12 @@
           confidently, and intentionally while maintaining a refined sense of style.
         </p>
       </div>
-      <img width="720" height="1080" class="page-portrait" src="images/products/azure/blue-mannequin.webp" alt="The Azure Ensemble on a mannequin showing its button-front blue jacket and maxi skirt" loading="eager" fetchpriority="high" />
+      <img width="720" height="1080" class="page-portrait" sizes="(max-width: 900px) min(88vw, 384px), min(33vw, 448px)" srcset="images/responsive/products-azure-blue-mannequin-320.webp 320w, images/responsive/products-azure-blue-mannequin-480.webp 480w, images/responsive/products-azure-blue-mannequin-640.webp 640w, images/products/azure/blue-mannequin.webp 720w" src="images/products/azure/blue-mannequin.webp" alt="The Azure Ensemble on a mannequin showing its button-front blue jacket and maxi skirt" loading="eager" fetchpriority="high" />
     </section>
 
     <section class="split-section">
       <div class="split-image">
-        <img width="720" height="1080" src="images/products/azure/blue-mannequin.webp" alt="The Azure Ensemble on a mannequin showing its button-front blue jacket and maxi skirt" loading="lazy" />
+        <img width="720" height="1080" sizes="min(90vw, 430px)" srcset="images/responsive/products-azure-blue-mannequin-320.webp 320w, images/responsive/products-azure-blue-mannequin-480.webp 480w, images/responsive/products-azure-blue-mannequin-640.webp 640w, images/products/azure/blue-mannequin.webp 720w" src="images/products/azure/blue-mannequin.webp" alt="The Azure Ensemble on a mannequin showing its button-front blue jacket and maxi skirt" loading="lazy" />
       </div>
 
       <div class="split-content">
@@ -252,7 +253,7 @@
   <div class="footer-content">
     <div class="footer-brand">
       <a href="index.html" class="footer-logo-wrap">
-        <img width="811" height="308" src="images/logo-full.png" alt="2Fit Apparel home" class="footer-logo-img" />
+        <img width="811" height="308" sizes="(max-width: 520px) 220px, 260px" srcset="images/responsive/logo-full-320.webp 320w, images/responsive/logo-full-480.webp 480w, images/responsive/logo-full-680.webp 680w, images/logo-full.png 811w" src="images/logo-full.png" alt="2Fit Apparel home" class="footer-logo-img" loading="lazy" decoding="async" />
       </a>
     </div>
 
@@ -276,6 +277,5 @@
   </div>
 </footer>
 
-  <script src="main.js"></script>
 </body>
 </html>
